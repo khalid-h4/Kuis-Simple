@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kuis Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Kuis Simple</h1>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <p>1. HTML adalah singkatan dari?</p>
+            <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+            <label><input type="radio" name="q1" value="b"> High Text Machine Language</label>
+            <label><input type="radio" name="q1" value="c"> Hyperlink Text Mark</label>
+            <label><input type="radio" name="q1" value="d"> Home Tool Markup</label>
+        </div>
+
+        <div class="question">
+            <p>2. CSS digunakan untuk?</p>
+            <label><input type="radio" name="q2" value="a"> Logika program</label>
+            <label><input type="radio" name="q2" value="b"> Database</label>
+            <label><input type="radio" name="q2" value="c"> Mengatur tampilan</label>
+            <label><input type="radio" name="q2" value="d"> Server</label>
+        </div>
+
+        <div class="question">
+            <p>3. JavaScript berjalan di?</p>
+            <label><input type="radio" name="q3" value="a"> Server</label>
+            <label><input type="radio" name="q3" value="b"> Browser</label>
+            <label><input type="radio" name="q3" value="c"> Database</label>
+            <label><input type="radio" name="q3" value="d"> Compiler</label>
+        </div>
+
+        <div class="question">
+            <p>4. Tag HTML untuk paragraf adalah?</p>
+            <label><input type="radio" name="q4" value="a">&lt;div&gt;</label>
+            <label><input type="radio" name="q4" value="b">&lt;p&gt;</label>
+            <label><input type="radio" name="q4" value="c">&lt;span&gt;</label>
+            <label><input type="radio" name="q4" value="d">&lt;h1&gt;</label>
+        </div>
+
+        <div class="question">
+            <p>5. JavaScript digunakan untuk?</p>
+            <label><input type="radio" name="q5" value="a"> Styling</label>
+            <label><input type="radio" name="q5" value="b"> Struktur halaman</label>
+            <label><input type="radio" name="q5" value="c"> Interaksi pengguna</label>
+            <label><input type="radio" name="q5" value="d"> Database</label>
+        </div>
+
+        <button type="button" onclick="cekJawaban()">Submit</button>
+        <button type="button" onclick="resetKuis()">Ulangi</button>
+    </form>
+
+    <p id="hasil"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
